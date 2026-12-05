@@ -12,6 +12,15 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
+    <title>4. Why Twelve Notes? Tuning, temperament and the number three</title>
+    <description>Priya and Sam on why the piano has twelve notes, and why almost none of them is quite in tune. Harmonics and simple ratios, beats, and the Pythagorean comma: why the circle of fifths never closes (three is odd); why twelve is the sweet spot, and 41 and 53 the next good numbers; meantone and the howling wolf fifth, and organs with split black keys; Zhu Zaiyu and Simon Stevin working out equal temperament in the 1580s; Bach and well temperament; why piano tuners stretch the octaves; how A became 440; and how choirs, barbershop quartets, gamelan, Indian and Arabic music do it differently. With synthesised tone examples, so you can hear the beats.</description>
+    <enclosure url="https://egodfrey-sunflower.github.io/claude-chat-website/podcast/background-process/episodes/04-why-twelve-notes.mp3" length="24704832" type="audio/mpeg"/>
+    <guid isPermaLink="false">cold-storage-04-why-twelve-notes</guid>
+    <pubDate>Sat, 05 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>3088</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>3. The Bottom Layer: Parquet and its challengers in 2026</title>
     <description>Priya and Sam are back for a deep dive into Apache Parquet. Why columns beat rows for analytics; how it began at Twitter and Cloudera (nearly as &quot;Red Elm&quot;); what&#x27;s inside a file (row groups, pages and the footer); the encodings and statistics that let readers skip almost everything; and the Dremel trick for nested data. Then the warts (no agreed &quot;v2&quot;, INT96, wide-table footers, random access), the 2026 challengers (Lance, Vortex, Nimble, F3, FastLanes) with their benchmark claims and the independent checks, how Parquet is fighting back (Variant, geospatial types, the ALP float encoding, a new footer), and why the table formats are where it gets decided.</description>
     <enclosure url="https://egodfrey-sunflower.github.io/claude-chat-website/podcast/background-process/episodes/03-parquet.mp3" length="20853120" type="audio/mpeg"/>
