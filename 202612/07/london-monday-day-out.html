@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Monday in London · 7 December 2026</title>
+<meta name="description" content="Ideas for a relaxed day out in London on Monday 7 December 2026: folk, carols, books, film, Christmas lights and where to eat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f1e7; --card:#fffdf8; --ink:#1c2230; --muted:#5f6677; --line:#e4d9c6;
+  --red:#a8362a; --green:#2c5a47; --gold:#a97c22; --sky1:#18233a; --sky2:#2d3d5e;
+  --chip:#efe6d5; --shadow:0 1px 2px rgba(28,34,48,.06),0 6px 20px rgba(28,34,48,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#10141d; --card:#181e2a; --ink:#ece5d8; --muted:#a2a8b6; --line:#2a3242;
+    --red:#e47a68; --green:#86bea2; --gold:#e2b75e; --sky1:#0b0f18; --sky2:#1b2540;
+    --chip:#232b3a; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-underline-offset:3px}
+a:hover{color:var(--red)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+.wrap{max-width:920px;margin:0 auto;padding:0 18px}
+
+/* ---------- hero ---------- */
+header.hero{
+  position:relative;overflow:hidden;color:#f4ecdc;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 22%,#fff8 50%,transparent 51%),
+    radial-gradient(1px 1px at 28% 64%,#fff7 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 47% 18%,#fff9 50%,transparent 51%),
+    radial-gradient(1px 1px at 63% 48%,#fff6 50%,transparent 51%),
+    radial-gradient(2px 2px at 78% 26%,#fffa 50%,transparent 51%),
+    radial-gradient(1px 1px at 88% 70%,#fff7 50%,transparent 51%),
+    radial-gradient(1px 1px at 6% 80%,#fff6 50%,transparent 51%),
+    radial-gradient(1.5px 1.5px at 38% 86%,#fff5 50%,transparent 51%),
+    radial-gradient(120% 90% at 85% -10%,#c99a3a33,transparent 60%),
+    linear-gradient(170deg,var(--sky1),var(--sky2));
+  padding:56px 0 34px;
+}
+header.hero::after{ /* rooftops */
+  content:"";position:absolute;left:0;right:0;bottom:-1px;height:46px;background:var(--paper);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 46' preserveAspectRatio='none'%3E%3Cpath d='M0 46V30h18v-8h10v8h22V18h6v-6h4v6h6v12h30V24l10-8 10 8v6h24V8h3V0h2v8h3v22h28V20h16v10h20V14l14-8 14 8v16h26V22h8v-6h3v6h9v8h20V26h12v4h28V18h10v12h22v16z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+          mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 46' preserveAspectRatio='none'%3E%3Cpath d='M0 46V30h18v-8h10v8h22V18h6v-6h4v6h6v12h30V24l10-8 10 8v6h24V8h3V0h2v8h3v22h28V20h16v10h20V14l14-8 14 8v16h26V22h8v-6h3v6h9v8h20V26h12v4h28V18h10v12h22v16z'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+}
+.kicker{font:600 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#e2b75e}
+header.hero h1{font-size:clamp(38px,8vw,66px);font-weight:800;margin:12px 0 10px;letter-spacing:-.01em}
+header.hero h1 em{font-weight:400;color:#e2b75e}
+header.hero p.lede{max-width:600px;font-size:17px;color:#d9d1c2;margin:0 0 22px}
+.wx{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:40px}
+.wx span{background:#ffffff14;border:1px solid #ffffff22;border-radius:999px;padding:6px 12px;font-size:14px;backdrop-filter:blur(4px)}
+
+/* ---------- nav ---------- */
+nav.jump{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.jump a{flex:none;font-size:14px;font-weight:500;text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--chip)}
+nav.jump a:hover{background:var(--red);color:#fff}
+
+section{padding:42px 0 6px;scroll-margin-top:56px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.sec-head h2{font-size:clamp(26px,5vw,34px);font-weight:600}
+.sec-sub{color:var(--muted);margin:0 0 20px;max-width:640px}
+.orn{color:var(--gold);font-family:Fraunces,serif;font-size:22px}
+
+/* ---------- top picks ---------- */
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.pick{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px;box-shadow:var(--shadow);overflow:hidden}
+.pick::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--accent,var(--red))}
+.pick .t{font:600 13px/1 Inter,sans-serif;color:var(--accent,var(--red));letter-spacing:.05em;text-transform:uppercase}
+.pick h3{font-size:21px;margin:8px 0 6px}
+.pick p{margin:0;color:var(--muted);font-size:15px}
+.pick .where{color:var(--ink);font-size:14px;margin-top:10px;font-weight:500}
+
+/* ---------- plans ---------- */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px 14px;padding:0 18px}
+.tabs button{flex:none}
+.tabs button{font:500 15px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.plan{display:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 8px;box-shadow:var(--shadow)}
+.plan.on{display:block}
+.plan h3{font-size:24px}
+.plan .pitch{color:var(--muted);margin:6px 0 16px}
+ol.steps{list-style:none;margin:0;padding:0;border-left:2px dashed var(--line);margin-left:52px}
+ol.steps li{position:relative;padding:0 0 16px 18px}
+ol.steps li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--red)}
+ol.steps .tm{position:absolute;left:-62px;top:2px;width:48px;text-align:right;font:600 13px Inter,sans-serif;color:var(--red)}
+ol.steps b{font-weight:600}
+ol.steps span{color:var(--muted);font-size:15px}
+
+/* ---------- filters + listings ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.filters button{font:500 14px Inter,sans-serif;border:1px solid var(--line);background:transparent;color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.slot{margin:0 0 6px}
+.slot h3.slot-title{font-size:15px;font-family:Inter,sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.slot h3.slot-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.ev{display:grid;grid-template-columns:70px 1fr;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.ev.hidden{display:none}
+.ev .when{font:600 17px/1.2 Fraunces,Georgia,serif;color:var(--red)}
+.ev .when small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:3px}
+.ev h4{font:600 18px/1.25 Fraunces,Georgia,serif;margin:0 0 3px}
+.ev .where{font-size:14px;color:var(--muted);margin:0 0 6px}
+.ev .where .tube::before{content:"⊖ ";color:var(--red);font-weight:600}
+.ev p.why{margin:0 0 8px;font-size:15px}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.b{font:600 12px/1 Inter,sans-serif;padding:5px 8px;border-radius:6px;background:var(--chip);color:var(--ink)}
+.b.free{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.b.warn{background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--gold)}
+.b.out{background:color-mix(in srgb,var(--red) 16%,transparent);color:var(--red)}
+.b.star{background:var(--ink);color:var(--paper)}
+
+/* ---------- feature (Cecil Sharp) ---------- */
+.feature{display:grid;grid-template-columns:1.2fr 1fr;gap:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+.feature .art{position:relative;min-height:260px;background:
+   radial-gradient(60% 50% at 30% 40%,#6f8f5a 0,transparent 70%),
+   radial-gradient(50% 60% at 75% 60%,#3f6b57 0,transparent 70%),
+   radial-gradient(40% 40% at 55% 25%,#c9a54a 0,transparent 70%),
+   radial-gradient(50% 50% at 15% 85%,#8c5a3a 0,transparent 70%),
+   linear-gradient(135deg,#2c4a3e,#5d7b4c);display:flex;align-items:flex-end;padding:20px;color:#fbf5e6}
+.feature .art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(100deg,#ffffff08 0 14px,transparent 14px 40px)}
+.feature .art div{position:relative;z-index:1}
+.feature .art .kicker{color:#f3d58a}
+.feature .art h3{font-size:30px;margin:6px 0 4px}
+.feature .art p{margin:0;font-size:14px;opacity:.9}
+.feature .txt{padding:20px 22px}
+.feature .txt p{margin:0 0 12px;font-size:15px}
+.feature .txt ul{margin:0 0 12px;padding-left:18px;font-size:15px}
+.feature .callout{border-left:3px solid var(--gold);padding:8px 12px;background:color-mix(in srgb,var(--gold) 10%,transparent);border-radius:0 10px 10px 0;font-size:15px;margin-bottom:12px}
+.timeline-mini{font-size:14px;color:var(--muted);margin:0;padding:0;list-style:none}
+.timeline-mini li{padding:3px 0}
+.timeline-mini b{color:var(--ink);font-weight:600;display:inline-block;min-width:44px}
+
+/* ---------- food ---------- */
+.food{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.food .col{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.food h3{font-size:21px;margin-bottom:8px}
+.food dl{margin:0}
+.food dt{font-weight:600;margin-top:10px}
+.food dt a{text-decoration:none}
+.food dd{margin:2px 0 0;color:var(--muted);font-size:14.5px}
+.note{background:color-mix(in srgb,var(--green) 12%,var(--card));border:1px solid color-mix(in srgb,var(--green) 30%,transparent);border-radius:14px;padding:14px 16px;margin-top:14px;font-size:15px}
+
+/* ---------- avoid ---------- */
+.avoid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.avoid div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.avoid h3{font-size:18px;margin-bottom:6px}
+.avoid ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--muted)}
+.avoid li{margin:3px 0}
+
+footer{margin:50px 0 0;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+
+@media (max-width:640px){
+  .feature{grid-template-columns:1fr}
+  .ev{grid-template-columns:1fr;gap:4px}
+  .ev .when small{display:inline;margin-left:6px}
+  ol.steps{margin-left:4px}
+  ol.steps .tm{position:static;display:block;text-align:left;width:auto}
+}
+@media print{nav.jump,.filters,.tabs{display:none}.plan{display:block!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Monday · 7 December 2026</div>
+    <h1>A Monday in <em>London</em></h1>
+    <p class="lede">An unhurried day out, starting from King's Cross &amp; Camden. Folk heritage, carols, crime fiction, cinema and Christmas lights, with good places to eat in between.</p>
+    <div class="wx">
+      <span>☀️ Sunny spells, dry</span>
+      <span>🌡️ 8°C, 7°C after dark</span>
+      <span>🍃 Barely a breeze</span>
+      <span>🌇 Sunset 15:52</span>
+    </div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Sections">
+  <div class="wrap">
+    <a href="#picks">Top picks</a>
+    <a href="#plans">Day plans</a>
+    <a href="#cecil">Cecil Sharp House</a>
+    <a href="#all">Everything on</a>
+    <a href="#food">Eat</a>
+    <a href="#avoid">Closed &amp; sold out</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ================= TOP PICKS ================= -->
+<section id="picks">
+  <div class="sec-head"><span class="orn">✦</span><h2>If you only read one thing</h2></div>
+  <p class="sec-sub">The five most interesting things happening <em>today</em>: one-offs and seasonal treats rather than the standard sights.</p>
+  <div class="picks">
+    <div class="pick" style="--accent:var(--red)">
+      <div class="t">19:30 · Tonight only</div>
+      <h3><a href="https://nimaxtheatres.com/shows/a-christmas-carol-live-reading/">A Christmas Carol: Live Reading</a></h3>
+      <p>Jim Broadbent, Imelda Staunton, Adrian Lester, Bella Ramsey and more read Dickens on stage. 80 minutes, no interval. Likely the last night.</p>
+      <div class="where">Lyric Theatre, Shaftesbury Ave · £25–120</div>
+    </div>
+    <div class="pick" style="--accent:var(--green)">
+      <div class="t">14:30 · Rare Monday matinee</div>
+      <h3><a href="https://www.royalalberthall.com/">Christmas with the Royal Choral Society</a></h3>
+      <p>200 voices, the RPO and a military band at the Royal Albert Hall, with carol sing-alongs. Alexander Armstrong presents.</p>
+      <div class="where">Royal Albert Hall · from ~£23 (check availability)</div>
+    </div>
+    <div class="pick" style="--accent:var(--gold)">
+      <div class="t">13:00 · Lunchtime</div>
+      <h3><a href="https://www.wigmore-hall.org.uk/whats-on/202612071300">Wigmore Hall: Suk &amp; Walton piano quartets</a></h3>
+      <p>The Leonore Trio with violist Lawrence Power, in London's loveliest small hall. An hour, and home by two.</p>
+      <div class="where">Wigmore Hall · £18 (£16 conc.)</div>
+    </div>
+    <div class="pick" style="--accent:#6b4c9a">
+      <div class="t">All day · 5 min from King's Cross</div>
+      <h3><a href="https://events.bl.uk/exhibitions/agathachristie">Agatha Christie: A World of Mystery</a></h3>
+      <p>Notebooks, drafts and never-shown items from Christie's private archive. Londonist gave it ★★★★★: "gripping from start to end".</p>
+      <div class="where">British Library · 9:30–18:00 · about £20–25</div>
+    </div>
+    <div class="pick" style="--accent:#2f6f8f">
+      <div class="t">17:15 · History at the Hall</div>
+      <h3><a href="https://www.ianvisits.co.uk/calendar/dick-whittington-the-man-the-myth-and-the-cat-435544/">Dick Whittington: The Man, the Myth (and the Cat)</a></h3>
+      <p>Panto season's hero, untangled by a City guide, inside the gilded Goldsmiths' Hall. Rarely open to the public.</p>
+      <div class="where">Goldsmiths' Hall, St Paul's · £15, book ahead</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PLANS ================= -->
+<section id="plans">
+  <div class="sec-head"><span class="orn">✦</span><h2>Four ready-made days</h2></div>
+  <p class="sec-sub">Each one is walkable or a single tube line, with plenty of sitting down. Pick one and swap pieces in from the full list below.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-plan="p1">🎻 Folk &amp; the canal</button>
+    <button role="tab" aria-selected="false" data-plan="p2">🎄 Carols &amp; Kensington</button>
+    <button role="tab" aria-selected="false" data-plan="p3">📚 Books, music &amp; lights</button>
+    <button role="tab" aria-selected="false" data-plan="p4">🎞️ The film-lover's day</button>
+  </div>
+
+  <div class="plan on" id="p1" role="tabpanel">
+    <h3>Folk &amp; the canal</h3>
+    <p class="pitch">Camden's quiet side: the home of English folk, a hilltop view, a towpath walk, then the lights of King's Cross after dark. Almost no tube needed.</p>
+    <ol class="steps">
+      <li><span class="tm">10:30</span><b>Cecil Sharp House</b> <span>Coffee in the café (from 10:00), and ask at reception whether Kennedy Hall is free to peek at the huge 1954 Ivon Hitchens mural. <a href="#cecil">More below ↓</a></span></li>
+      <li><span class="tm">11:30</span><b>Primrose Hill</b> <span>Five minutes up the road. The best free skyline view in London, and it'll be clear today.</span></li>
+      <li><span class="tm">12:15</span><b>Lunch at Greenberry Café</b> <span>101 Regent's Park Rd, the Primrose Hill favourite. All-day breakfast menu, mains £11–19. Open till 15:00, bookable.</span></li>
+      <li><span class="tm">13:45</span><b>Regent's Canal towpath</b> <span>From Camden Lock east to Granary Square: flat, about 35 minutes past narrowboats and gasholders.</span></li>
+      <li><span class="tm">14:30</span><b>Agatha Christie at the British Library</b> <span>Five minutes from the canal. Allow 90 minutes. The free Treasures gallery is next door.</span></li>
+      <li><span class="tm">16:30</span><b>King's Cross Winter Market</b> <span>Granary Square stalls, fountains and canal lights as it gets dark (11:00–22:00). Mulled something.</span></li>
+      <li><span class="tm">18:00</span><b>Dinner at Barrafina or Caravan</b> <span>Both in Coal Drops Yard / Granary Square. Or hop to the West End for the 19:30 <i>Christmas Carol</i> reading.</span></li>
+    </ol>
+  </div>
+
+  <div class="plan" id="p2" role="tabpanel">
+    <h3>Carols &amp; Kensington</h3>
+    <p class="pitch">The most festive option: a behind-the-scenes library talk, lunch in the world's oldest museum café, and the Royal Albert Hall doing Christmas properly.</p>
+    <ol class="steps">
+      <li><span class="tm">11:30</span><b>V&amp;A National Art Library talk</b> <span>Free. A look inside the grand reading room most visitors never see. Piccadilly line direct from King's Cross to South Kensington.</span></li>
+      <li><span class="tm">12:30</span><b>Lunch in the V&amp;A Café</b> <span>The Morris, Gamble and Poynter rooms: tiles, stained glass, and cafeteria prices.</span></li>
+      <li><span class="tm">14:30</span><b>Christmas with the Royal Choral Society</b> <span>Royal Albert Hall matinee: carols, sing-alongs, full orchestra. About two hours.</span></li>
+      <li><span class="tm">16:45</span><b>Afternoon light</b> <span>Stroll across Hyde Park to the Albert Memorial as the sun goes down, or Piccadilly line to Covent Garden for the 55ft tree.</span></li>
+      <li><span class="tm">18:00</span><b>Dinner, Covent Garden</b> <span>Clos Maggiore's blossom conservatory for a treat, or Hawksmoor Seven Dials (Monday is £5 BYO corkage).</span></li>
+      <li><span class="tm">19:30</span><b>Or more carols</b> <span>St Martin's Voices, candlelit at St Martin-in-the-Fields, with a new Bob Chilcott Advent cantata premiered.</span></li>
+    </ol>
+  </div>
+
+  <div class="plan" id="p3" role="tabpanel">
+    <h3>Books, music &amp; lights</h3>
+    <p class="pitch">The classic: crime fiction in the morning, chamber music at lunch, the West End's windows at dusk, a starry Dickens reading at night.</p>
+    <ol class="steps">
+      <li><span class="tm">10:00</span><b>Agatha Christie at the British Library</b> <span>Beat the crowds: it opens at 9:30, right by King's Cross.</span></li>
+      <li><span class="tm">12:00</span><b>To Marylebone</b> <span>Victoria line to Oxford Circus, then a 10-minute walk. A quick bite on Marylebone Lane.</span></li>
+      <li><span class="tm">13:00</span><b>Wigmore Hall lunchtime concert</b> <span>Suk and Walton piano quartets, an hour long.</span></li>
+      <li><span class="tm">14:30</span><b>Christmas lights walk</b> <span>Regent Street's angels → Carnaby → Liberty → Fortnum &amp; Mason's windows on Piccadilly.</span></li>
+      <li><span class="tm">15:30</span><b>Festive afternoon tea at Fortnum's</b> <span>Diamond Jubilee Tea Salon, about £88, book ahead. (Cheaper: The Wolseley's classic tea, ~£45.)</span></li>
+      <li><span class="tm">17:00</span><b>Choral Evensong, Westminster Abbey</b> <span>Free, about 45 minutes. Arrive 20 minutes early. Or rest up.</span></li>
+      <li><span class="tm">19:30</span><b><i>A Christmas Carol</i>: Live Reading</b> <span>Lyric Theatre, Shaftesbury Avenue. Out by 20:50 for a late supper.</span></li>
+    </ol>
+  </div>
+
+  <div class="plan" id="p4" role="tabpanel">
+    <h3>The film-lover's day</h3>
+    <p class="pitch">For anyone in the party who'd rather be in a cinema. Repertory screenings, a David Lean documentary, and Muppets.</p>
+    <ol class="steps">
+      <li><span class="tm">11:00</span><b>Barbican Senior Community Cinema</b> <span><i>Cactus Pears</i> plus a ScreenTalk. Free, book online.</span></li>
+      <li><span class="tm">13:00</span><b>Lunch in Bloomsbury or Covent Garden</b> <span>Noble Rot on Lamb's Conduit St, or Sagar near Somerset House.</span></li>
+      <li><span class="tm">15:00</span><b><i>Tokyo Godfathers</i> 4K, Prince Charles Cinema</b> <span>Satoshi Kon's Christmas Eve caper: warm, funny, beautifully restored.</span></li>
+      <li><span class="tm">17:30</span><b><i>Maverick: The Epic Adventures of David Lean</i>, Garden Cinema</b> <span>Branagh voices Lean; Coppola, Cuarón and Wes Anderson talk. Time Out ★★★★.</span></li>
+      <li><span class="tm">17:45</span><b>or <i>The Muppet Christmas Carol</i>, Prince Charles</b> <span>The 18:00 is already sold out, so book this one fast.</span></li>
+      <li><span class="tm">20:30</span><b><i>Eyes Wide Shut</i> on 35mm, Prince Charles</b> <span>Kubrick's Christmas film, for the night owls.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CECIL SHARP ================= -->
+<section id="cecil">
+  <div class="sec-head"><span class="orn">✦</span><h2>About Cecil Sharp House</h2></div>
+  <p class="sec-sub">The headquarters of English folk music and dance, a 12-minute walk from Camden Town. Here's what a visit looks like today.</p>
+  <div class="feature">
+    <div class="art">
+      <div>
+        <div class="kicker">2 Regent's Park Road, NW1</div>
+        <h3>Cecil Sharp House</h3>
+        <p>Folk England (formerly the EFDSS) · Grade II listed · opened 1930</p>
+      </div>
+    </div>
+    <div class="txt">
+      <div class="callout"><b>Today:</b> no events, and the Vaughan Williams Memorial Library is closed on Mondays. The <b>café is open 10:00–17:00</b>, so it's a good coffee stop. To see the mural, phone first on <a href="tel:+442074852206">020 7485 2206</a> and ask whether Kennedy Hall is free.</div>
+      <p><b>The mural.</b> Ivon Hitchens spent three years painting a 69 × 20 ft woodland scene of English folk dances and customs across the end wall of Kennedy Hall. When it was unveiled in 1954 it was the largest mural in the country.</p>
+      <ul class="timeline-mini">
+        <li><b>1930</b> Opens as a memorial to collector Cecil Sharp: the UK's first purpose-built folk arts centre.</li>
+        <li><b>1940</b> Four bombs destroy the entrance and musicians' gallery. The rare books were already safe in Cheshire.</li>
+        <li><b>1951</b> Rebuilt and reopened by Princess Margaret.</li>
+        <li><b>1954</b> Hitchens' mural fills the wall where the gallery was.</li>
+        <li><b>2026</b> The society renames itself Folk England.</li>
+      </ul>
+      <p style="margin-top:12px"><b>Worth coming back for this week:</b></p>
+      <ul>
+        <li><b>Tue–Fri</b>: the library, free, drop in 10:00–17:00</li>
+        <li><b>Wed 9</b>: <a href="https://www.folkengland.org/whats-on/26-gigs/16016-salt-house-dec-2026">Salt House</a>, winter folk trio, 19:30, £17.50</li>
+        <li><b>Fri 11</b>: <a href="https://www.folkengland.org/whats-on/27-dances/14417-friday-feet-2026">Friday Feet</a> drop-in folk dancing, £10 / £7 conc., cash, no partner needed</li>
+        <li><b>Sat 12</b>: <a href="https://www.folkengland.org/whats-on/27-dances/15735-the-london-barndance-company-2026">London Barndance Company</a>, caller-led, 20:00, £17 (and you'd dance under the mural)</li>
+      </ul>
+      <p style="font-size:14px;color:var(--muted);margin:0"><a href="https://www.folkengland.org/csh-about-us">History</a> · <a href="https://artuk.org/discover/stories/ivon-hitchens-mural">The mural on Art UK</a> · <a href="https://www.folkengland.org/travel-to-cecil-sharp-house">Getting there</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ALL LISTINGS ================= -->
+<section id="all">
+  <div class="sec-head"><span class="orn">✦</span><h2>Everything on today</h2></div>
+  <p class="sec-sub">By time of day. Tap a filter to narrow it down. Badges: <span class="b free">Free</span> <span class="b warn">Check</span> = details not confirmed on the venue's own site.</p>
+  <div class="filters" role="group" aria-label="Filter">
+    <button aria-pressed="true" data-f="all">All</button>
+    <button aria-pressed="false" data-f="music">🎵 Music &amp; carols</button>
+    <button aria-pressed="false" data-f="history">🏛️ History &amp; talks</button>
+    <button aria-pressed="false" data-f="film">🎞️ Film</button>
+    <button aria-pressed="false" data-f="festive">🎄 Festive</button>
+    <button aria-pressed="false" data-f="stage">🎭 Stage &amp; comedy</button>
+    <button aria-pressed="false" data-f="free">Free</button>
+  </div>
+
+  <div class="slot">
+    <h3 class="slot-title">Morning &amp; all day</h3>
+
+    <article class="ev" data-tags="history">
+      <div class="when">9:30–18:00</div>
+      <div><h4><a href="https://events.bl.uk/exhibitions/agathachristie">Agatha Christie: A World of Mystery</a></h4>
+        <p class="where">British Library · <span class="tube">King's Cross St Pancras</span></p>
+        <p class="why">Over 100 items from Christie's life and private archive, many never shown before. The free Treasures gallery has Magna Carta, Beatles lyrics and a new American Revolution display.</p>
+        <div class="badges"><span class="b star">★★★★★ Londonist</span><span class="b">about £20–25</span><span class="b">Book online</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="history free">
+      <div class="when">10:00–18:00</div>
+      <div><h4><a href="https://www.londonmuseum.org.uk/smithfield/">The new London Museum, Smithfield</a></h4>
+        <p class="where">West Smithfield market halls · <span class="tube">Farringdon (1 stop)</span></p>
+        <p class="why">Opened nine days ago in the restored Victorian meat-market halls: the Lord Mayor's State Coach, the Cheapside Hoard, Charles I's execution vest, and a window onto passing Thameslink trains. A Monday will be far calmer than the opening weekends.</p>
+        <div class="badges"><span class="b free">Free</span><span class="b">Timed ticket, some walk-ins</span><span class="b">Reviews: mixed–good</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="history">
+      <div class="when">10:00–17:00</div>
+      <div><h4><a href="https://www.britishmuseum.org/exhibitions/korea">Korea, British Museum</a></h4>
+        <p class="where">Bloomsbury · <span class="tube">Russell Square</span> or 15 min walk</p>
+        <p class="why">The Museum's first big Korea show in 40 years: Goryeo celadon, Joseon porcelain, national treasures on loan. Free woodcuts display in the same building. (The Bayeux Tapestry is sold out.)</p>
+        <div class="badges"><span class="b">£20 (£18 conc.)</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="festive free">
+      <div class="when">11:00–22:00</div>
+      <div><h4><a href="https://www.kingscross.co.uk/">King's Cross Winter Market</a></h4>
+        <p class="where">Granary Square · <span class="tube">King's Cross St Pancras</span></p>
+        <p class="why">Stalls and canal-side lights on the doorstep. Best after 16:30.</p>
+        <div class="badges"><span class="b free">Free</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="festive">
+      <div class="when">11:00–20:00</div>
+      <div><h4><a href="https://www.ianvisits.co.uk/calendar/the-city-christmas-fair-in-aid-of-wellbeing-in-women-411303/">City Christmas Fair, Drapers' Hall</a></h4>
+        <p class="where">Throgmorton St · <span class="tube">Bank</span></p>
+        <p class="why">A chance to get inside one of the City's grandest livery halls. 50+ stalls, tea and Champagne, in aid of a women's health charity.</p>
+        <div class="badges"><span class="b">£12</span><span class="b">Eventbrite</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="history free">
+      <div class="when">11:30<small>or 14:00</small></div>
+      <div><h4><a href="https://www.vam.ac.uk/whatson/2026/12/07/day">V&amp;A National Art Library talk</a></h4>
+        <p class="where">V&amp;A South Kensington · <span class="tube">South Kensington</span></p>
+        <p class="why">A short tour of the V&amp;A's grand reading room and archive. Pairs with the Royal Albert Hall matinee (take the 11:30).</p>
+        <div class="badges"><span class="b free">Free</span></div></div>
+    </article>
+
+    <article class="ev" data-tags="film free">
+      <div class="when">11:00</div>
+      <div><h4><a href="https://tickets.barbican.org.uk/choose-seats/3748801">Senior Community Cinema: <i>Cactus Pears</i> + ScreenTalk</a></h4>
+        <p class="where">Barbican Cinema · <span class="tube">Barbican</span></p>
+        <p class="why">The Barbican's monthly morning screening for older audiences, with a post-film talk.</p>
+        <div class="badges"><span class="b free">Free</span><span class="b">Book</span></div></div>
+    </article>
+  </div>
+
+  <div class="slot">
+    <h3 class="slot-title">Lunchtime</h3>
+    <article class="ev" data-tags="music">
+      <div class="when">13:00</div>
+      <div><h4><a href="https://www.wigmore-hall.org.uk/whats-on/202612071300">Suk &amp; Walton Piano Quartets</a></h4>
+        <p class="where">Wigmore Hall · <span class="tube">Bond Street</span></p>
+        <p class="why">Leonore Piano Trio + Lawrence Power (viola). Suk's lush Op. 1 and Walton's rarely heard quartet. The Monday-lunchtime series is usually live on Radio 3.</p>
+        <div class="badges"><span class="b">£18 / £16</span><span class="b warn">Check availability</span></div></div>
+    </article>
+    <article class="ev" data-tags="music free">
+      <div class="when">13:10</div>
+      <div><h4><a href="https://t4.rcm.ac.uk/events/details/?id=3892175">Royal College of Music recital</a></h4>
+        <p class="where">St James's Piccadilly · <span class="tube">Piccadilly Circus</span></p>
+        <p class="why">RCM students in chamber music, in Wren's church. Just walk in. Fortnum's windows are next door.</p>
+        <div class="badges"><span class="b free">Free</span><span class="b">No ticket</span></div></div>
+    </article>
+  </div>
+
+  <div class="slot">
+    <h3 class="slot-title">Afternoon</h3>
+    <article class="ev" data-tags="music festive">
+      <div class="when">14:30<small>also 19:30</small></div>
+      <div><h4><a href="https://www.royalalberthall.com/">Christmas with the Royal Choral Society</a></h4>
+        <p class="where">Royal Albert Hall · <span class="tube">South Kensington</span></p>
+        <p class="why">200 voices, the Royal Philharmonic Orchestra and the British Imperial Military Band, with carols, sing-alongs and Alexander Armstrong presenting. Probably the best all-round fit for today.</p>
+        <div class="badges"><span class="b">from ~£23</span><span class="b warn">Official seats may be thin, check resale</span></div></div>
+    </article>
+    <article class="ev" data-tags="film">
+      <div class="when">14:30</div>
+      <div><h4><a href="https://riocinema.org.uk/Rio.dll/WhatsOn?f=3211533"><i>Love Actually</i>: Classic Matinee</a></h4>
+        <p class="where">Rio Cinema, Dalston · <span class="tube">Dalston Kingsland</span></p>
+        <p class="why">The Rio's monthly over-60s screening: £2.50, with free tea, coffee and biscuits. A lovely old art-deco cinema.</p>
+        <div class="badges"><span class="b">£2.50 over-60s</span></div></div>
+    </article>
+    <article class="ev" data-tags="film">
+      <div class="when">15:00</div>
+      <div><h4><a href="https://princecharlescinema.com/prince-charles-cinema/booknow/31628047"><i>Tokyo Godfathers</i> (4K)</a></h4>
+        <p class="where">Prince Charles Cinema · <span class="tube">Leicester Square</span></p>
+        <p class="why">Satoshi Kon's 2003 anime: three homeless misfits find a baby on Christmas Eve. Funny, humane, gorgeous.</p>
+        <div class="badges"><span class="b">Book</span></div></div>
+    </article>
+    <article class="ev" data-tags="film">
+      <div class="when">15:15<small>also 17:50</small></div>
+      <div><h4><a href="https://tickets.barbican.org.uk/choose-seats/3867401"><i>I See Buildings Fall Like Lightning</i></a></h4>
+        <p class="where">Barbican Cinema · <span class="tube">Barbican</span> (also Garden Cinema 15:30)</p>
+        <p class="why">Clio Barnard's new film, adapted by Enda Walsh from Keiran Goddard's novel.</p>
+        <div class="badges"><span class="b">£15.50 / £12.50 over-65</span></div></div>
+    </article>
+    <article class="ev" data-tags="festive">
+      <div class="when">11:00–21:00</div>
+      <div><h4><a href="https://www.somersethouse.org.uk/whats-on/skate-somerset-house">Skate at Somerset House</a></h4>
+        <p class="where">Strand · <span class="tube">Temple</span></p>
+        <p class="why">The grandest rink in London, in an 18th-century courtyard. Watching from the side with a hot drink is free and just as nice.</p>
+        <div class="badges"><span class="b">from £13 + fee</span><span class="b free">Free to watch</span></div></div>
+    </article>
+  </div>
+
+  <div class="slot">
+    <h3 class="slot-title">Dusk (sunset 15:52)</h3>
+    <article class="ev" data-tags="music free festive">
+      <div class="when">17:00</div>
+      <div><h4><a href="https://westminster-abbey.org/worship-music/services-times/regular-services/evensong">Choral Evensong</a></h4>
+        <p class="where">Westminster Abbey · <span class="tube">Westminster</span> (or St Paul's, 17:00)</p>
+        <p class="why">Sung evensong in Advent: the cheapest great concert in London. Arrive 20 minutes early.</p>
+        <div class="badges"><span class="b free">Free</span><span class="b warn">Check choir is singing</span></div></div>
+    </article>
+    <article class="ev" data-tags="history">
+      <div class="when">17:15–20:00</div>
+      <div><h4><a href="https://www.ianvisits.co.uk/calendar/dick-whittington-the-man-the-myth-and-the-cat-435544/">Dick Whittington: The Man, the Myth (and the Cat)</a></h4>
+        <p class="where">Goldsmiths' Hall · <span class="tube">St Paul's</span></p>
+        <p class="why">City guide Jill Finch separates the real medieval Lord Mayor from the panto legend, inside one of the City's most splendid livery halls.</p>
+        <div class="badges"><span class="b">£15</span><span class="b">Book ahead</span></div></div>
+    </article>
+    <article class="ev" data-tags="film">
+      <div class="when">17:30</div>
+      <div><h4><a href="https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/"><i>Maverick: The Epic Adventures of David Lean</i></a></h4>
+        <p class="where">The Garden Cinema · <span class="tube">Holborn</span></p>
+        <p class="why">New documentary on the director of <i>Lawrence of Arabia</i> and <i>Brief Encounter</i>, with Branagh as Lean's voice. A small, lovely independent cinema.</p>
+        <div class="badges"><span class="b star">★★★★ Time Out</span><span class="b">~£15</span></div></div>
+    </article>
+    <article class="ev" data-tags="film festive">
+      <div class="when">17:45</div>
+      <div><h4><a href="https://princecharlescinema.com/prince-charles-cinema/booknow/31628017"><i>The Muppet Christmas Carol</i></a></h4>
+        <p class="where">Prince Charles Cinema · <span class="tube">Leicester Square</span></p>
+        <p class="why">Michael Caine plays it straight; the Muppets don't. The 18:00 screening has sold out.</p>
+        <div class="badges"><span class="b warn">Selling fast</span></div></div>
+    </article>
+    <article class="ev" data-tags="festive free">
+      <div class="when">After 16:30</div>
+      <div><h4>West End lights walk</h4>
+        <p class="where">Oxford Circus → Green Park · <span class="tube">Oxford Circus</span></p>
+        <p class="why">Regent Street's angels (their 10th year), Carnaby's neon, Liberty, then Fortnum &amp; Mason's windows. Or join the guided <a href="https://www.walks.com/our-walks/christmas-lights-walk/">London Walks lights walk</a> from Embankment at 18:00 (£20, seniors £15).</p>
+        <div class="badges"><span class="b free">Free (self-guided)</span></div></div>
+    </article>
+    <article class="ev" data-tags="festive free">
+      <div class="when">11:00–22:00</div>
+      <div><h4><a href="https://www.southbankcentre.co.uk/">Southbank Winter Market &amp; Winter Light</a></h4>
+        <p class="where">Queen's Walk · <span class="tube">Embankment</span>, over the bridge</p>
+        <p class="why">Riverside chalets and a free trail of light art once it's dark.</p>
+        <div class="badges"><span class="b free">Free</span></div></div>
+    </article>
+  </div>
+
+  <div class="slot">
+    <h3 class="slot-title">Evening</h3>
+    <article class="ev" data-tags="stage festive">
+      <div class="when">19:30</div>
+      <div><h4><a href="https://nimaxtheatres.com/shows/a-christmas-carol-live-reading/"><i>A Christmas Carol</i>: Live Reading</a></h4>
+        <p class="where">Lyric Theatre · <span class="tube">Piccadilly Circus</span></p>
+        <p class="why">Jim Broadbent, Imelda Staunton, Adrian Lester, Adjoa Andoh, Paapa Essiedu, Bella Ramsey. 80 minutes, no interval. The booking period ends tonight.</p>
+        <div class="badges"><span class="b star">Top pick</span><span class="b">£25–120</span></div></div>
+    </article>
+    <article class="ev" data-tags="music festive">
+      <div class="when">19:30</div>
+      <div><h4><a href="https://www.stmartinsvoices.com/event-details-registration/christmas-with-st-martins-voices-3">Christmas with St Martin's Voices</a></h4>
+        <p class="where">St Martin-in-the-Fields · <span class="tube">Charing Cross</span></p>
+        <p class="why">Candlelit carols with the audience joining in, plus the world premiere of a new Advent cantata by Bob Chilcott.</p>
+        <div class="badges"><span class="b warn">Check price</span></div></div>
+    </article>
+    <article class="ev" data-tags="music stage">
+      <div class="when">19:30</div>
+      <div><h4><a href="https://www.rbo.org.uk/production/un-ballo-in-maschera-philipp-stolzl">Verdi: <i>Un ballo in maschera</i></a></h4>
+        <p class="where">Royal Opera House · <span class="tube">Covent Garden</span></p>
+        <p class="why">New Philipp Stölzl production under music director Jakub Hrůša, with Castronovo and Byström. Long (2h50) but the big night out.</p>
+        <div class="badges"><span class="b">£12–327</span></div></div>
+    </article>
+    <article class="ev" data-tags="stage">
+      <div class="when">19:30</div>
+      <div><h4><a href="https://www.chortle.co.uk/">Austentatious: An Improvised Jane Austen Novel</a></h4>
+        <p class="where">Vaudeville Theatre · <span class="tube">Charing Cross</span></p>
+        <p class="why">A whole "lost" Austen novel, improvised in Regency dress from an audience-suggested title. Gentle, clever, very funny, and suits all ages.</p>
+        <div class="badges"><span class="b">£21.50</span></div></div>
+    </article>
+    <article class="ev" data-tags="history free">
+      <div class="when">18:00</div>
+      <div><h4><a href="https://www.gresham.ac.uk/node/16359">Gresham lecture: Offence and the Future of Courtesy</a></h4>
+        <p class="where">Barnard's Inn Hall · <span class="tube">Chancery Lane</span></p>
+        <p class="why">Prof. Linda Woodhead on how societies manage offence, in a 15th-century hall. One hour.</p>
+        <div class="badges"><span class="b free">Free</span><span class="b">Register</span></div></div>
+    </article>
+    <article class="ev" data-tags="film">
+      <div class="when">20:30</div>
+      <div><h4><a href="https://princecharlescinema.com/prince-charles-cinema/booknow/31628044"><i>Eyes Wide Shut</i> (35mm)</a></h4>
+        <p class="where">Prince Charles Cinema · <span class="tube">Leicester Square</span></p>
+        <p class="why">Kubrick's last film, set at Christmas, on film. Also tonight: <a href="https://whatson.bfi.org.uk/"><i>Snowpiercer</i></a> at BFI Southbank (20:35, £9.50).</p>
+        <div class="badges"><span class="b">Book</span></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- ================= FOOD ================= -->
+<section id="food">
+  <div class="sec-head"><span class="orn">✦</span><h2>Where to eat</h2></div>
+  <p class="sec-sub">All open on Mondays, chosen to sit near the plans above.</p>
+  <div class="food">
+    <div class="col">
+      <h3>Lunch</h3>
+      <dl>
+        <dt><a href="https://hardens.com/az/restaurants/london/nw1/greenberry-cafe.htm">Greenberry Café</a> · Primrose Hill</dt>
+        <dd>Neighbourhood favourite by Cecil Sharp House. All-day breakfast, £11–19. Until 15:00, bookable.</dd>
+        <dt><a href="https://www.barrafina.co.uk/coal-drops-yard">Barrafina</a> · Coal Drops Yard</dt>
+        <dd>Top-class tapas cooked to order at the counter. 12–15, 17–22. £££. Counter stools only.</dd>
+        <dt><a href="https://caravanandco.com/pages/kings-cross">Caravan</a> · Granary Square</dt>
+        <dd>Big relaxed warehouse by the Winter Market. 08:00–22:30. ££.</dd>
+        <dt><a href="https://noblerot.co.uk/">Noble Rot</a> · Lamb's Conduit St</dt>
+        <dd>Cosy, old-London wine bar with a short seasonal menu. Book. £££.</dd>
+        <dt>Sagar · Catherine St, Covent Garden</dt>
+        <dd>South Indian vegetarian, very good value, two minutes from Somerset House. £.</dd>
+        <dt>V&amp;A Café · South Kensington</dt>
+        <dd>The world's first museum café, in three Victorian rooms. 10–17. £.</dd>
+      </dl>
+    </div>
+    <div class="col">
+      <h3>Afternoon tea</h3>
+      <dl>
+        <dt>The Montague on the Gardens · Bloomsbury</dt>
+        <dd>Quiet, traditional festive tea by the British Museum, with mulled wine. £70. Vegan and gluten-free menus.</dd>
+        <dt><a href="https://www.fortnumandmason.com/">Fortnum &amp; Mason</a> · Piccadilly</dt>
+        <dd>The Diamond Jubilee Tea Salon: the definitive festive tea. From about £88. Book.</dd>
+        <dt>The Wolseley · Piccadilly</dt>
+        <dd>Grand café, classic (non-festive) tea about £45. Easier to get into.</dd>
+        <dt>One Aldwych · by Somerset House</dt>
+        <dd>A playful <i>Charlie and the Chocolate Factory</i> tea. From £75.</dd>
+      </dl>
+    </div>
+    <div class="col">
+      <h3>Dinner</h3>
+      <dl>
+        <dt><a href="https://thehawksmoor.com/">Hawksmoor Seven Dials</a></dt>
+        <dd>Warm, dependable steak. Set menu £30–35. <b>Mondays: BYO wine, £5 corkage.</b></dd>
+        <dt><a href="https://www.closmaggiore.com/">Clos Maggiore</a> · Covent Garden</dt>
+        <dd>The blossom-and-fairy-lights conservatory: the most festive room in town. ££££, book.</dd>
+        <dt>Bancone · William IV St</dt>
+        <dd>Fresh pasta, cooked to order, near Trafalgar Square. ££.</dd>
+        <dt>Barrafina or Caravan · King's Cross</dt>
+        <dd>If you end at the Winter Market.</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="note"><b>🥗 Dietary needs (vegan, or no onion/garlic):</b> nobody publishes an onion- and garlic-free menu, so mention it when booking and again at the table. Cooked-to-order kitchens cope best (Barrafina's plancha, Hawksmoor's grill, fresh pasta at Bancone). At Sagar, ask for "Jain" style, which means no onion or garlic. The Montague and Fortnum's both do vegan teas.</div>
+</section>
+
+<!-- ================= AVOID ================= -->
+<section id="avoid">
+  <div class="sec-head"><span class="orn">✦</span><h2>Don't get caught out</h2></div>
+  <div class="avoid">
+    <div><h3>🚫 Closed on Mondays</h3>
+      <ul><li>Royal Academy</li><li>Wellcome Collection</li><li>Charles Dickens Museum</li><li>Sir John Soane's Museum</li><li>Postal Museum &amp; Mail Rail</li><li>Foundling Museum</li><li>Barbican &amp; Hayward art galleries</li><li>Kensington Palace (Mon &amp; Tue)</li><li>Hampton Court (closed today)</li><li>Vaughan Williams Memorial Library</li><li>Rules restaurant</li></ul></div>
+    <div><h3>🎟️ Sold out today</h3>
+      <ul><li>Bob Dylan, Royal Festival Hall (resale only, £££)</li><li>Bayeux Tapestry, British Museum (all of December)</li><li>Christmas at Kew light trail (watch for returns)</li><li>Yotam Ottolenghi, Barbican (resale only)</li><li><i>Muppet Christmas Carol</i> 18:00, Prince Charles</li><li>National Gallery Bruegel talk (livestream instead)</li></ul></div>
+    <div><h3>ℹ️ Good to know</h3>
+      <ul><li>Dark by about 16:30, so do outdoor things first.</li><li>Concessions: Barbican cinema has over-65 prices, Wigmore £16, the Rio £2.50 for over-60s.</li><li>Many venue sites block automated checks; items marked <span class="b warn">Check</span> came from listings, so glance at the venue's site first.</li></ul></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    Made with Claude, 7 December 2026. Sources: venue sites, ianVisits, Chortle, Londonist, Time Out, Folk England, Met Office.<br>
+    <a href="../../index.html">← All pages</a>
+  </div>
+</footer>
+
+<script>
+// plan tabs
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('.plan').forEach(p=>p.classList.toggle('on',p.id===b.dataset.plan));
+}));
+// filters
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+  const f=b.dataset.f;
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.ev').forEach(e=>e.classList.toggle('hidden',f!=='all'&&!e.dataset.tags.split(' ').includes(f)));
+  document.querySelectorAll('.slot').forEach(s=>s.style.display=s.querySelector('.ev:not(.hidden)')?'':'none');
+}));
+</script>
+</body>
+</html>
