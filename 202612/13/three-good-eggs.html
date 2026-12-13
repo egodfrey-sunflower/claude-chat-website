@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Three good eggs · breakfast near Shepherd’s Bush</title>
-<meta name="description" content="Three smart breakfasts a walk or a short Tube hop from Shepherd’s Bush, mapped, with egg dishes, no-egg alternatives, prices and hours. Checked 13 December 2026.">
+<meta name="description" content="Three smart breakfasts a walk or a short Tube hop from Shepherd’s Bush, mapped, with egg dishes, no-egg and vegan alternatives, prices and hours. Checked 13 December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..800,100;1,9..144,500,100&family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -12,11 +12,11 @@
 :root{
   color-scheme:light dark;
   --paper:#f3eadb; --card:#fffbf2; --ink:#1d1b17; --muted:#6b6457; --line:rgba(29,27,23,.22);
-  --yolk:#f5ae1b; --yolk-dk:#e08a0b; --tomato:#cf4327; --frame:#1d1b17;
+  --green:#2c6b4a; --yolk:#f5ae1b; --yolk-dk:#e08a0b; --tomato:#cf4327; --frame:#1d1b17;
 }
 @media (prefers-color-scheme:dark){
   :root{ --paper:#161b18; --card:#1e2622; --ink:#f3eadb; --muted:#a79f90; --line:rgba(243,234,219,.2);
-    --tomato:#f0765c; --frame:#3a4640; }
+    --tomato:#f0765c; --green:#7fc29b; --frame:#3a4640; }
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -56,6 +56,8 @@ dd span{display:block;font-size:.85rem;color:var(--muted)}
 .note{font-size:.85rem;color:var(--muted);margin:26px 0 0;border-top:1px solid var(--line);padding-top:14px}
 footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .eggs h4.alt{color:var(--tomato);font-size:1rem;margin-top:8px;padding-top:9px;border-top:1px dashed var(--line)}
+.eggs h4.veg{color:var(--green);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.eggs h4.veg span{font-size:.6rem;font-style:normal}
 .bench{margin:22px 0 0;border-top:1.5px solid var(--ink)}
 .bench div{padding:12px 0;border-bottom:1px solid var(--line)}
 .bench h4{font:700 1.2rem Fraunces,Georgia,serif;margin:0}
@@ -67,14 +69,14 @@ footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);dis
 <body>
 <div class="wrap">
   <header>
-    <div class="mono">The W12 breakfast field guide · second edition · checked 13 December 2026</div>
+    <div class="mono">The W12 breakfast field guide · third edition · checked 13 December 2026</div>
     <h1>Three <em>good</em> eggs<span class="dot"></span></h1>
-    <p class="deck">The smartest proper breakfasts a walk or a short Tube hop from Shepherd’s Bush: ranked, mapped and egg-audited, because Imogen requires eggs. Not everyone at the table does, so each comes with a no-egg order too.</p>
+    <p class="deck">The smartest proper breakfasts a walk or a short Tube hop from Shepherd’s Bush: ranked, mapped and egg-audited, because Imogen requires eggs. One of the party won’t touch them and another is vegan, so every stop is tested three ways.</p>
   </header>
 
   <a class="poster" href="three-good-eggs/three-good-eggs.png">
-    <img src="three-good-eggs/three-good-eggs.png" width="2400" height="5434"
-         alt="Poster titled Three good eggs. A dark green street map runs from Shepherd’s Bush to Bayswater with the Central line drawn in red and three fried-egg pins: 1, The Park at Queensway, three stops and a one-minute walk; 2, Chet’s on Shepherd’s Bush Green, a seven-minute walk; 3, Eggbreak at Notting Hill Gate, two stops and a two-minute walk. Below are a card for each with egg dishes, no-egg dishes and prices, a list of runners-up, and a week chart showing all three serve eggs every morning.">
+    <img src="three-good-eggs/three-good-eggs.png" width="2400" height="5660"
+         alt="Poster titled Three good eggs. A dark green street map runs from Shepherd’s Bush to Bayswater with the Central line drawn in red and three fried-egg pins: 1, The Park at Queensway, three stops and a one-minute walk; 2, Chet’s on Shepherd’s Bush Green, a seven-minute walk; 3, Eggbreak at Notting Hill Gate, two stops and a two-minute walk. Below are a card for each with egg dishes, no-egg dishes, vegan dishes and prices, a list of runners-up, and a week chart showing all three serve eggs every morning.">
   </a>
   <p class="mono hint">Tap the poster for full size · details in text below</p>
 
@@ -97,6 +99,9 @@ footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);dis
     </ul><h4 class="alt">No eggs, thanks</h4><ul>
       <li>Smoked salmon &amp; cream cheese bagel<i></i><b>£19.75</b></li>
       <li>Buttermilk pancakes<i></i><b>£21.75</b></li>
+    </ul><h4 class="alt veg">Vegan <span class="mono">8 marked on the menu</span></h4><ul>
+      <li>House granola<i></i><b>£12.25</b></li>
+      <li>Coconut yoghurt, chia &amp; banana bowl<i></i><b>£13</b></li>
     </ul></div>
   </section>
 
@@ -117,6 +122,9 @@ footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);dis
     </ul><h4 class="alt">No eggs, thanks</h4><ul>
       <li>Avocado toast, nam jim<i></i><b>£13</b></li>
       <li>Americana pancake stack<i></i><b>£13 / £15</b></li>
+    </ul><h4 class="alt veg">Vegan <span class="mono">4 marked, all on the 7–11am menu</span></h4><ul>
+      <li>Granola, coconut yoghurt<i></i><b>£10</b></li>
+      <li>Chia bowl, lychee &amp; coconut milk<i></i><b>£11</b></li>
     </ul></div>
   </section>
 
@@ -137,18 +145,21 @@ footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);dis
     </ul><h4 class="alt">No eggs, thanks</h4><ul>
       <li>Ari’s pancakes, banana<i></i><b>£16</b></li>
       <li>Moza toastie, mozzarella<i></i><b>£18</b></li>
+    </ul><h4 class="alt veg">Vegan <span class="mono">1 dish marked, plus sides</span></h4><ul>
+      <li>Porridge, mango &amp; peanut butter<i></i><b>£11</b></li>
+      <li>Sides: mushrooms, avocado<i></i><b>£5 / £4</b></li>
     </ul></div>
   </section>
 
   <h2>On the bench</h2>
   <div class="bench">
-    <div><h4>Holland Park Café</h4><p>In the park itself, about 20 minutes on foot. Daily 8am–4pm. Eggs on sourdough £9.50, blueberry pancakes £14.90. <a href="https://www.daisygreenfood.com/hollandpark/">daisygreenfood.com</a></p></div>
-    <div><h4>Burnt</h4><p>163 Askew Road, 23 minutes on foot. From 8am, 9am on Sundays. Eggs any style £9, buttermilk pancakes £14.50. <a href="https://www.burntrestaurant.co.uk/burnt-askew">burntrestaurant.co.uk</a></p></div>
+    <div><h4>Holland Park Café</h4><p>In the park itself, about 20 minutes on foot. Daily 8am–4pm. Eggs on sourdough £9.50, pancakes £14.90; one vegan granola. <a href="https://www.daisygreenfood.com/hollandpark/">daisygreenfood.com</a></p></div>
+    <div><h4>Burnt</h4><p>163 Askew Road, 23 minutes on foot. From 8am, 9am on Sundays. Eggs any style £9, pancakes £14.50; vegan by request. <a href="https://www.burntrestaurant.co.uk/burnt-askew">burntrestaurant.co.uk</a></p></div>
     <div><h4>Granger &amp; Co</h4><p>175 Westbourne Grove. From 7am, 8am on Sundays; breakfast until noon. Walk-ins only by day. <a href="https://grangerandco.com/locations/notting-hill">grangerandco.com</a></p></div>
     <div class="out"><h4>Julie’s</h4><p>Struck off. Lovely, but Saturdays only and never before 11.30am. That is lunch.</p></div>
   </div>
 
-  <p class="note">Hours, dishes and prices come from each venue’s own website and menus, read on 13 December 2026: The Park’s autumn 2026 menus, Chet’s November 2026 menus and Eggbreak’s online menu. “No eggs” picks are dishes with no egg named in them; batters and bakes may still contain some. Walking times are estimates along mapped streets at 4.8 km/h. The ranking is opinion. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+  <p class="note">Hours, dishes and prices come from each venue’s own website and menus, read on 13 December 2026: The Park’s autumn 2026 menus, Chet’s November 2026 menus and Eggbreak’s online menu. “No eggs” picks are dishes with no egg named in them; batters and bakes may still contain some. Vegan picks are dishes the menus mark as vegan. Walking times are estimates along mapped streets at 4.8 km/h. The ranking is opinion. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
 
   <footer class="mono"><span>Made with Claude, 13 December 2026</span><a href="../../index.html">← All pages</a></footer>
 </div>
