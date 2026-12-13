@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three good eggs · breakfast near Shepherd’s Bush</title>
+<meta name="description" content="The three smartest breakfasts within a 25-minute walk of Shepherd’s Bush station, mapped, with egg dishes, prices and hours. Checked 13 December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,500..800,100;1,9..144,500,100&family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#f3eadb; --card:#fffbf2; --ink:#1d1b17; --muted:#6b6457; --line:rgba(29,27,23,.22);
+  --yolk:#f5ae1b; --yolk-dk:#e08a0b; --tomato:#cf4327; --frame:#1d1b17;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --paper:#161b18; --card:#1e2622; --ink:#f3eadb; --muted:#a79f90; --line:rgba(243,234,219,.2);
+    --tomato:#f0765c; --frame:#3a4640; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 'DM Sans',system-ui,-apple-system,sans-serif}
+a{color:inherit;text-decoration-color:var(--yolk-dk);text-underline-offset:3px;text-decoration-thickness:1.5px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.mono{font:500 .68rem/1.4 'DM Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+header{padding:28px 0 22px}
+h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:800;font-size:clamp(3rem,15vw,5.6rem);line-height:.9;letter-spacing:-.03em;margin:10px 0 0}
+h1 em{font-weight:500}
+h1 .dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--yolk);box-shadow:inset 0 0 0 2px var(--yolk-dk);margin-left:.04em}
+.deck{font-size:1.1rem;margin:18px 0 0;max-width:34em}
+.poster{display:block;margin:6px -18px 0;border-top:1.5px solid var(--frame);border-bottom:1.5px solid var(--frame)}
+@media (min-width:800px){.poster{margin:6px 0 0;border:1.5px solid var(--frame);border-radius:6px;overflow:hidden;box-shadow:5px 5px 0 var(--frame)}}
+.poster img{display:block;width:100%;height:auto}
+.hint{margin:10px 0 0;text-align:center}
+h2{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:1.5rem;margin:38px 0 4px}
+.pick{border-top:1.5px solid var(--ink);padding:20px 0 6px;margin-top:22px}
+.pick header{display:flex;align-items:center;gap:14px;padding:0}
+.num{flex:none;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--yolk);box-shadow:inset 0 0 0 2px var(--yolk-dk);display:grid;place-items:center;font:800 1.3rem Fraunces,Georgia,serif;color:#1d1b17}
+.kicker{color:var(--tomato)}
+h3{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:700;font-size:2.2rem;line-height:1;margin:0}
+.addr{margin:12px 0 0}
+.pick p{margin:8px 0 0}
+dl{margin:14px 0 0}
+dl div{display:grid;grid-template-columns:6.2rem 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+dt{padding-top:.2rem}
+dd{margin:0}
+dd b{font-weight:600}
+dd span{display:block;font-size:.85rem;color:var(--muted)}
+.eggs{background:var(--card);border:1.5px solid var(--frame);border-radius:6px;padding:12px 14px;margin:14px 0 0}
+.eggs h4{font:italic 500 1.1rem Fraunces,Georgia,serif;margin:0 0 4px}
+.eggs ul{list-style:none;margin:0;padding:0}
+.eggs li{display:flex;align-items:baseline;gap:6px;padding:4px 0;font-size:.95rem}
+.eggs li i{flex:1;border-bottom:1.5px dotted var(--line);transform:translateY(-3px);min-width:12px}
+.eggs li b{font:500 .9rem 'DM Mono',ui-monospace,monospace}
+.note{font-size:.85rem;color:var(--muted);margin:26px 0 0;border-top:1px solid var(--line);padding-top:14px}
+footer{margin:30px 0 0;padding:18px 0 40px;border-top:1.5px solid var(--ink);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mono">The W12 breakfast field guide · checked 13 December 2026</div>
+    <h1>Three <em>good</em> eggs<span class="dot"></span></h1>
+    <p class="deck">The smartest breakfasts within a 25-minute walk of Shepherd’s Bush station: ranked, mapped and egg-audited. Late breakfasts included. The other word is not used here.</p>
+  </header>
+
+  <a class="poster" href="three-good-eggs/three-good-eggs.png">
+    <img src="three-good-eggs/three-good-eggs.png" width="2400" height="4854"
+         alt="Poster titled Three good eggs. A dark green street map of Shepherd’s Bush shows three fried-egg pins with dotted walking routes from Shepherd’s Bush station: 1, Julie’s in Holland Park, 13 minutes; 2, Chet’s on Shepherd’s Bush Green, 7 minutes; 3, Burnt on Askew Road, 23 minutes. Below are a card for each with egg dishes and prices, and a week chart showing Julie’s serves eggs on Saturdays only while Chet’s and Burnt serve them every day.">
+  </a>
+  <p class="mono hint">Tap the poster for full size · details in text below</p>
+
+  <h2>The three, in words</h2>
+
+  <section class="pick">
+    <header><div class="num">1</div><div><div class="mono kicker">The occasion</div><h3>Julie’s</h3></div></header>
+    <div class="mono addr">135 Portland Road, Holland Park W11 4LW</div>
+    <p>A Holland Park fixture since 1969, reopened in 2024 with modern French cooking from chef patron Owen Kenworthy and a terrace on Clarendon Cross. The dressiest eggs on the map by some distance.</p>
+    <dl>
+      <div><dt class="mono">Eggs on</dt><dd><b>Saturdays only, from 11.30am</b><span>Sunday is given over to the roast. No finish time is published.</span></dd></div>
+      <div><dt class="mono">On foot</dt><dd><b>13 minutes</b><span>1.1 km from Shepherd’s Bush station</span></dd></div>
+      <div><dt class="mono">Table</dt><dd><b>Book ahead</b><span>£2 cover + 14.5% service · <a href="https://www.juliesrestaurant.com/">juliesrestaurant.com</a></span></dd></div>
+    </dl>
+    <div class="eggs"><h4>The egg options</h4><ul>
+      <li>Eggs florentine, hollandaise<i></i><b>£21</b></li>
+      <li>Julie’s omelette with crab<i></i><b>£24</b></li>
+      <li>Croque madame, frites<i></i><b>£25</b></li>
+      <li>The Full French, fried eggs<i></i><b>£27</b></li>
+    </ul></div>
+  </section>
+
+  <section class="pick">
+    <header><div class="num">2</div><div><div class="mono kicker">The any-morning</div><h3>Chet’s</h3></div></header>
+    <div class="mono addr">The Hoxton, 65 Shepherd’s Bush Green W12 8QE</div>
+    <p>The Thai-Americana diner inside The Hoxton, with a menu from Kris Yenbamroong of LA’s Night + Market. Hotel polish, a 7am start every day of the week, and the shortest walk from the Tube.</p>
+    <dl>
+      <div><dt class="mono">Eggs on</dt><dd><b>Daily 7–11am</b><span>Saturday and Sunday eggs run on to 4pm. On weekdays lunch takes over at noon.</span></dd></div>
+      <div><dt class="mono">On foot</dt><dd><b>7 minutes</b><span>0.5 km from Shepherd’s Bush station</span></dd></div>
+      <div><dt class="mono">Table</dt><dd><b>Book ahead</b><span>Card only · 12.5% service · <a href="https://thehoxton.com/london/shepherds-bush/chets-restaurant/">Chet’s at The Hoxton</a></span></dd></div>
+    </dl>
+    <div class="eggs"><h4>The egg options</h4><ul>
+      <li>Eggs your way on sourdough<i></i><b>£12</b></li>
+      <li>Thai omelette (weekends)<i></i><b>£13</b></li>
+      <li>Bodega sandwich, fluffy egg<i></i><b>£14</b></li>
+      <li>Sriracha eggs royale<i></i><b>£17</b></li>
+    </ul></div>
+  </section>
+
+  <section class="pick">
+    <header><div class="num">3</div><div><div class="mono kicker">The locals’ one</div><h3>Burnt</h3></div></header>
+    <div class="mono addr">163 Askew Road W12 9AU</div>
+    <p>A white-fronted café-restaurant on Askew Road that names its egg farm (St Ewe), pours Climpson &amp; Sons coffee and stocks Dusty Knuckle pastries. Less gloss than the other two, more craft.</p>
+    <dl>
+      <div><dt class="mono">Eggs on</dt><dd><b>Mon–Sat 8am–4pm</b><span>Sunday 9am–4pm</span></dd></div>
+      <div><dt class="mono">On foot</dt><dd><b>23 minutes</b><span>1.9 km from Shepherd’s Bush station</span></dd></div>
+      <div><dt class="mono">Table</dt><dd><b>Book or walk in</b><span>12.5% service · <a href="https://www.burntrestaurant.co.uk/burnt-askew">burntrestaurant.co.uk</a></span></dd></div>
+    </dl>
+    <div class="eggs"><h4>The egg options</h4><ul>
+      <li>St Ewe eggs any style, toast<i></i><b>£9</b></li>
+      <li>Seasonal omelette<i></i><b>£14</b></li>
+      <li>Kimchi kedgeree, fried egg<i></i><b>£15</b></li>
+      <li>’Nduja croque madame, fried egg<i></i><b>£16.50</b></li>
+    </ul></div>
+  </section>
+
+  <p class="note">Hours, dishes and prices come from each venue’s own website and menus, read on 13 December 2026. Julie’s and Chet’s menus are dated November 2026. Burnt’s is an undated sample menu, so its dishes will change with the season. Walking times are estimates along mapped streets at 4.8 km/h. The ranking is opinion. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+
+  <footer class="mono"><span>Made with Claude, 13 December 2026</span><a href="../../index.html">← All pages</a></footer>
+</div>
+</body>
+</html>
